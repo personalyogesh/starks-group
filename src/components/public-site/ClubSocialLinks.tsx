@@ -24,7 +24,7 @@ const PRIMARY_CHANNELS = [
     detail: "Match highlights",
     Icon: Youtube,
   },
-] as const;
+].filter((channel) => channel.href);
 
 type Variant = "footer" | "contact" | "toolbar";
 

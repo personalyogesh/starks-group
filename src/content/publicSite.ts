@@ -28,7 +28,8 @@ export const PUBLIC_SITE = {
   social: {
     instagram: "https://www.instagram.com/starkscricketclub/",
     facebook: "https://www.facebook.com/share/1FEvmfc9FX/",
-    youtube: "https://www.youtube.com/@starks4cricket",
+    /** Hidden while undefined. Add the new channel address here and the links come back. */
+    youtube: undefined as string | undefined,
     x: "https://x.com/clubstarks?s=21&t=BAMIGs5adc1xl19nJGtDEw",
   },
   myCricket360: {
@@ -232,7 +233,7 @@ export type SocialHighlight = {
   isChannelLink?: boolean;
 };
 
-const BASE_SOCIAL_HIGHLIGHTS: SocialHighlight[] = [
+const BASE_SOCIAL_HIGHLIGHTS: Array<Omit<SocialHighlight, "href"> & { href?: string }> = [
   {
     id: "highlight-instagram",
     platform: "instagram",
@@ -265,7 +266,7 @@ const BASE_SOCIAL_HIGHLIGHTS: SocialHighlight[] = [
 ];
 
 /** Curated outbound links only—edit here; no APIs or media mirroring. */
-export const SOCIAL_HIGHLIGHTS = BASE_SOCIAL_HIGHLIGHTS;
+export const SOCIAL_HIGHLIGHTS = BASE_SOCIAL_HIGHLIGHTS.filter((item): item is SocialHighlight => Boolean(item.href));
 
 export const PUBLIC_NAV = [
   { href: "/", label: "Home" },
