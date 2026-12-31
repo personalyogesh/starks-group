@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
 
 import logo from "@/assets/starks-logo.jpg";
@@ -15,6 +16,7 @@ const navLinkClass =
 
 export default function PublicNavbar() {
   const [open, setOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     if (!open) return;
@@ -59,7 +61,8 @@ export default function PublicNavbar() {
               <Link
                 key={item.href}
                 href={item.href}
-                className={navLinkClass}
+                aria-current={pathname === item.href ? "page" : undefined}
+                className={`${navLinkClass} aria-[current=page]:bg-(--club-tint) aria-[current=page]:text-(--club-heading)`}
               >
                 {item.label}
               </Link>
@@ -115,7 +118,8 @@ export default function PublicNavbar() {
                 key={item.href}
                 href={item.href}
                 onClick={() => setOpen(false)}
-                className="rounded-xl px-4 py-3.5 text-base font-semibold text-slate-800 hover:bg-slate-100 active:bg-slate-200 dark:text-slate-100 dark:hover:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary"
+                aria-current={pathname === item.href ? "page" : undefined}
+                className="aria-[current=page]:bg-(--club-tint) rounded-xl px-4 py-3.5 text-base font-semibold text-slate-800 hover:bg-slate-100 active:bg-slate-200 dark:text-slate-100 dark:hover:bg-slate-800 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-primary"
               >
                 {item.label}
               </Link>

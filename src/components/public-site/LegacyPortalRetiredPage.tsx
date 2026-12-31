@@ -9,13 +9,10 @@ export default function LegacyPortalRetiredPage() {
       <p className="text-xs font-bold uppercase tracking-wide text-brand-gold">Starks Cricket</p>
       <h1 className="mt-2 text-2xl sm:text-3xl font-extrabold text-brand-deep dark:text-slate-50">Member portal retired</h1>
       <p className="mt-4 text-slate-700 dark:text-slate-300 leading-relaxed">
-        The previous sign-in, community feed and member dashboard ran on Firebase. We're focusing this site on public club
-        information while <strong>{PUBLIC_SITE.myCricket360.title}</strong> is prepared for registration and team tools.
+        Member sign-in is no longer on this website. Player registration and team tools are moving to{" "}
+        <strong>{PUBLIC_SITE.myCricket360.title}</strong>.
       </p>
-      <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">
-        No action is required on your part. Historical club resources in git are preserved; live member data is not restored
-        on this public site.
-      </p>
+      <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">You don’t need to do anything.</p>
       <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
         <Link
           href="/"

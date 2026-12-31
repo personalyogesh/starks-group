@@ -2,6 +2,15 @@
 const legacyPortal = "/legacy-portal";
 
 const nextConfig = {
+  // Same-origin route to the My Cricket 360 public API (approved public content only).
+  async rewrites() {
+    return [
+      {
+        source: "/mc360/v1/public/:path*",
+        destination: "https://mycricket360-api.onrender.com/v1/public/:path*",
+      },
+    ];
+  },
   async redirects() {
     return [
       { source: "/login", destination: legacyPortal, permanent: false },

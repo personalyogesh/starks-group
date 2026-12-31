@@ -2,7 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Instagram } from "lucide-react";
 
-import { SPONSOR_HASHTAG_INDIA, SPONSORSHIP_SUPPORT } from "@/content/publicSite";
+import { SPONSOR_HASHTAG_INDIA } from "@/content/publicSite";
 
 export function FeaturedSponsorSection() {
   return (
@@ -21,7 +21,7 @@ export function FeaturedSponsorSection() {
           <p className="text-sm font-semibold text-brand-primary mt-1">{SPONSOR_HASHTAG_INDIA.tagline}</p>
           <p className="text-sm text-slate-500 dark:text-slate-400 mt-1">{SPONSOR_HASHTAG_INDIA.location}</p>
           <p className="mt-3 text-slate-700 dark:text-slate-300 leading-relaxed">{SPONSOR_HASHTAG_INDIA.description}</p>
-          <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{SPONSOR_HASHTAG_INDIA.exclusivityBlurb}</p>
+          <p className="mt-3 text-sm text-slate-600 dark:text-slate-400">{SPONSOR_HASHTAG_INDIA.thankYou}</p>
           <div className="mt-5 flex flex-wrap gap-3">
             <Link
               href="/sponsors"
@@ -50,7 +50,6 @@ export function FeaturedSponsorSection() {
           />
         </div>
       </div>
-      <p className="px-6 pb-4 text-xs text-slate-500 dark:text-slate-400 text-center">{SPONSORSHIP_SUPPORT.exclusivityNote}</p>
     </section>
   );
 }

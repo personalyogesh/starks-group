@@ -16,8 +16,7 @@ export default function PublicSponsorsPage() {
           Powering Starks Cricket
         </h1>
         <p className="mt-3 text-slate-700 dark:text-slate-300">
-          We highlight verified partners who help our cricket community. Match media stays on Instagram, Facebook and
-          YouTube—linked from our Social highlights, not duplicated here.
+          Meet the partners who help our cricket community, and find out how to join them.
         </p>
       </header>
 
@@ -38,7 +37,7 @@ export default function PublicSponsorsPage() {
           <p className="text-slate-700 dark:text-slate-300 leading-relaxed">{SPONSOR_HASHTAG_INDIA.description}</p>
           <p className="text-sm text-slate-500 dark:text-slate-400">{SPONSOR_HASHTAG_INDIA.location}</p>
           <p className="text-sm text-slate-600 dark:text-slate-400 border-l-4 border-brand-gold pl-3">
-            {SPONSOR_HASHTAG_INDIA.exclusivityBlurb}
+            {SPONSOR_HASHTAG_INDIA.thankYou}
           </p>
           <a
             href={SPONSOR_HASHTAG_INDIA.instagramUrl}
@@ -58,7 +57,7 @@ export default function PublicSponsorsPage() {
       <section className="rounded-2xl border border-slate-200 bg-slate-50 p-8 text-center max-w-xl mx-auto dark:border-slate-800 dark:bg-slate-900">
         <h2 className="text-lg font-extrabold text-brand-deep dark:text-slate-50">Partnership enquiries</h2>
         <p className="mt-2 text-sm text-slate-600 dark:text-slate-400">
-          Email the club using verified contact details. We do not process sponsorship payments on this website.
+          Tell us about your business and how you’d like to support the club.
         </p>
         <a href={mailto} className="mt-4 inline-flex min-h-[48px] items-center rounded-xl border-2 border-brand-primary px-6 font-bold text-brand-primary">
           {PUBLIC_SITE.contactEmail}
