@@ -7,7 +7,7 @@ export async function POST(req: Request) {
 
   const hasCreds = Boolean(process.env.PAYPAL_CLIENT_ID && process.env.PAYPAL_CLIENT_SECRET);
   if (!hasCreds) {
-    return new NextResponse("PayPal is not configured. Set PAYPAL_CLIENT_ID and PAYPAL_CLIENT_SECRET.", { status: 501 });
+    return new NextResponse("Payments are not available.", { status: 501 });
   }
 
   // Real integration would call PayPal capture endpoint and return capture result.

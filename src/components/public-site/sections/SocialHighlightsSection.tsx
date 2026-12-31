@@ -29,7 +29,7 @@ export function SocialHighlightsSection({ id = "social-highlights" }: { id?: str
   return (
     <section aria-labelledby={id}>
       <h2 id={id} className="text-2xl font-extrabold text-brand-deep dark:text-slate-50">
-        Social highlights
+        Follow the club
       </h2>
       <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">
         Match photos, videos and celebrations, as they happen.
@@ -46,14 +46,13 @@ export function SocialHighlightsSection({ id = "social-highlights" }: { id?: str
               <span className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wide text-brand-primary">
                 <PlatformIcon platform={item.platform} />
                 {platformLabel[item.platform]}
-                {item.isChannelLink ? " · Channel" : " · Post"}
               </span>
               <span className="mt-1 font-bold text-slate-900 dark:text-slate-50">{item.title}</span>
               {item.description ? (
                 <span className="mt-1 text-sm text-slate-600 dark:text-slate-400">{item.description}</span>
               ) : null}
               <span className="mt-2 inline-flex items-center gap-1 text-sm font-semibold text-brand-primary">
-                Open link <ExternalLink className="size-3.5" aria-hidden />
+                {item.isChannelLink ? "Follow us" : "See the post"} <ExternalLink className="size-3.5" aria-hidden />
               </span>
             </a>
           </li>

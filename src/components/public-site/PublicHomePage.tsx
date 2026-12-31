@@ -102,6 +102,7 @@ export default function PublicHomePage({ keyMomentYears }: { keyMomentYears: Key
           </section>
         ) : null}
 
+        <SocialHighlightsSection />
         <PlayerRecognitionSection limit={3} />
 
         <section aria-labelledby="about-heading" className="max-w-3xl">
@@ -118,9 +119,8 @@ export default function PublicHomePage({ keyMomentYears }: { keyMomentYears: Key
 
         <ClubAchievementsSection />
         <ClubNewsSection />
-        <SocialHighlightsSection />
         <FeaturedSponsorSection />
-        <SupportStarksSection compact />
+        <SupportStarksSection />
       </Container>
     </>
   );

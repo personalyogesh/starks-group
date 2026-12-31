@@ -54,10 +54,8 @@ export default function PublicFooter() {
           </div>
 
           <div>
-            <div className="font-bold mb-3">Follow (photos &amp; match video)</div>
-            <p className="text-xs text-white/60 mb-3 max-w-xs">
-              Instagram, Facebook and YouTube are our primary channels for match-day media—not duplicated on this site.
-            </p>
+            <div className="font-bold mb-3">Follow us</div>
+            <p className="text-sm text-white/75 mb-3 max-w-xs">Match photos, videos and club updates.</p>
             <ClubSocialLinks variant="footer" />
           </div>
         </div>

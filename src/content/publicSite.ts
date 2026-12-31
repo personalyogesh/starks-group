@@ -37,9 +37,6 @@ export const PUBLIC_SITE = {
     slug: "starks",
     /** Same-origin route; see next.config.js. */
     apiBase: "/mc360",
-    status: "coming-soon" as const,
-    blurb:
-      "Player registration, team tools and consent-managed public content will move to My Cricket 360. This website will display only approved public updates from club admins.",
   },
 } as const;
 
@@ -98,9 +95,9 @@ export const CLUB_ANNOUNCEMENTS: ClubAnnouncement[] = [
   {
     id: "welcome-v2",
     date: "2026-11-01",
-    title: "Welcome to the Starks public site",
+    title: "Welcome to our new website",
     summary:
-      "Our refreshed website focuses on fixtures, club news, sponsors and match-day memories. Member tools are moving to My Cricket 360.",
+      "Find our matches, club news, sponsors and match-day memories, all in one place.",
   },
 ];
 
@@ -184,8 +181,7 @@ export const SPONSOR_HASHTAG_INDIA = {
   tagline: "Indian Authentic Food",
   description:
     "Hashtag India proudly supports Starks Cricket. Experience authentic Indian cuisine in the heart of Cary, NC.",
-  exclusivityBlurb:
-    "Hashtag India Cary is our featured restaurant partner on starksgroup.org. We do not list additional food sponsors here unless verified by club leadership.",
+  thankYou: "Thank you to Hashtag India Cary for supporting our club.",
   logoSrc: "/partners/hashtag-india-optimized.png",
   instagramUrl: "https://www.instagram.com/hashtagindia_cary_nc?igsh=MWI1em95NTFkMzVkbg==",
   instagramHandle: "@hashtagindia_cary_nc",
@@ -193,14 +189,10 @@ export const SPONSOR_HASHTAG_INDIA = {
 } as const;
 
 export const SPONSORSHIP_SUPPORT = {
-  headline: "Support Starks Cricket",
-  body: "Community sponsorship helps cover cricket-related expenses—equipment, grounds, match-day operations and club events—so players and families can focus on the game.",
-  exclusivityNote:
-    "Hashtag India Cary remains our featured partner on this site. Other partnerships are published only when verified.",
-  ecosystemNote:
-    "Starks Cricket, CGI Steelers Cricket and My Cricket 360 share a low-cost digital ecosystem for club promotion and player engagement. Player registration, private profiles, kit sizes, birthdays and photo consent stay in My Cricket 360—not on this public site.",
+  headline: "Become a sponsor",
+  body: "Put your business alongside a cricket family that has been playing together since 2018. Your support helps pay for equipment, grounds and club events.",
   inquirySubject: "Sponsorship inquiry — Starks Cricket",
-  inquiryCtaLabel: "Sponsorship inquiry",
+  inquiryCtaLabel: "Talk to us about sponsoring",
 } as const;
 
 export type VerifiedClubHighlight = {
@@ -219,7 +211,7 @@ export const VERIFIED_CLUB_HIGHLIGHTS: VerifiedClubHighlight[] = [
   {
     id: "mega-smash-2026",
     title: "Mega Smash 2026",
-    detail: "Twelve-match Division D6 schedule published for the 2026 Mega Smash season.",
+    detail: "Twelve matches in Division D6.",
   },
   {
     id: "featured-partner",
@@ -245,7 +237,7 @@ const BASE_SOCIAL_HIGHLIGHTS: SocialHighlight[] = [
     id: "highlight-instagram",
     platform: "instagram",
     title: "Starks Cricket on Instagram",
-    description: "Primary home for match photos, reels and celebrations.",
+    description: "Match photos, reels and celebrations.",
     href: PUBLIC_SITE.social.instagram,
     isChannelLink: true,
   },
@@ -261,7 +253,7 @@ const BASE_SOCIAL_HIGHLIGHTS: SocialHighlight[] = [
     id: "highlight-youtube",
     platform: "youtube",
     title: "Match highlights on YouTube",
-    description: "Recaps and video from the pitch—open the channel for the latest uploads.",
+    description: "Recaps and video from the pitch.",
     href: PUBLIC_SITE.social.youtube,
     isChannelLink: true,
   },
