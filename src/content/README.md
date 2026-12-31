@@ -1,6 +1,6 @@
 # Starks public website content
 
-The public V2 site loads content from **local typed files** and **`public/` assets** — no Firebase, CMS, paid APIs, or mirrored social media.
+The public V2 site loads content from **local typed files** and **`public/` assets** — no Firebase, CMS, paid APIs, or mirrored social media—plus approved content from My Cricket 360.
 
 ## Where to update what
 
@@ -15,6 +15,8 @@ The public V2 site loads content from **local typed files** and **`public/` asse
 | Mega Smash 2026 fixture list | `src/data/starksFixtures2026.ts` → `MEGA_SMASH_2026_OFFICIAL_SCHEDULE` |
 | On-site photo gallery (subset) | `public/key-moments/{year}/` + optional captions in `src/lib/localKeyMoments.ts` |
 | Featured sponsor (Hashtag India Cary) | `src/content/publicSite.ts` → `SPONSOR_HASHTAG_INDIA`, logo `public/partners/hashtag-india-optimized.png` |
+| Homepage seasons and shirt colours | `src/content/publicSite.ts` → `SEASONS` |
+| Contact form topics | `src/content/publicSite.ts` → `ENQUIRY_TOPICS` |
 | SEO defaults | `src/lib/publicSiteMetadata.ts` |
 | Legacy member URLs | `next.config.js` → `redirects` |
 
@@ -32,7 +34,7 @@ Registration, kit sizes, birthdays and photo consent belong in **My Cricket 360*
 
 The public site stays **read-only** for visitors. Club admins will publish through **My Cricket 360** (central, club-scoped workflow).
 
-When a My Cricket 360 **public content API** is available, this app will load published items server-side by `club_id` (Starks only). Until then, **`src/content/publicSite.ts`** and related local files remain the source of truth—edit files and deploy as today. No Firebase member admin or a separate Starks-only dashboard on this site.
+Fixtures, results, teams, announcements, recognitions and albums that an admin has approved for the public now load from the My Cricket 360 public API (club `starks`), through the `/mc360/v1/public` rewrite in `next.config.js`. They appear alongside the content in **`src/content/publicSite.ts`**. A Mega Smash game also published in the app is shown once, using the app's version. No Firebase member admin or a separate Starks-only dashboard on this site.
 
 ## After editing
 

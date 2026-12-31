@@ -1,16 +1,31 @@
 @config "../../tailwind.config.js";
 @import "tailwindcss";
+@import "../club-kit/club-kit.css";
 
 :root {
   --background: #ffffff;
   --foreground: #0f172a; /* slate-900 */
   color-scheme: light;
+
+  /* Colours read by src/club-kit */
+  --club-primary: #1e3a8a;
+  --club-deep: #142a66;
+  --club-accent: #d4af37;
+  --club-link: #1e3a8a;
+  --club-heading: #142a66;
+  --club-tint: #e4ebfa;
+  --club-gutter: 1rem;
 }
 
 .dark:root {
   --background: #0b1220;
   --foreground: #e2e8f0; /* slate-200 */
   color-scheme: dark;
+
+  --club-primary: #2f55c4;
+  --club-link: #a9c1fb;
+  --club-heading: #f1f5f9;
+  --club-tint: #16244a;
 }
 
 @theme inline {
@@ -39,6 +54,7 @@ body {
 .dark .border-slate-200 { border-color: rgb(51 65 85) !important; }
 .dark .border-slate-100 { border-color: rgb(30 41 59) !important; }
 .dark .text-brand-deep { color: rgb(226 232 240) !important; }
+.dark .text-brand-primary { color: rgb(169 193 251) !important; }
 .dark .bg-brand-bg { background-color: rgb(11 18 32) !important; }
 .dark .text-blue-700 { color: rgb(147 197 253) !important; }
 .dark .bg-blue-100 { background-color: rgb(30 58 138 / 0.35) !important; }

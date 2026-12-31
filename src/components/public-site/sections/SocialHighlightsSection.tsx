@@ -32,8 +32,7 @@ export function SocialHighlightsSection({ id = "social-highlights" }: { id?: str
         Social highlights
       </h2>
       <p className="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-400 max-w-2xl">
-        Ongoing match photos, videos and celebrations live on our social channels. This site links to verified posts only—we
-        do not host or auto-sync social media here.
+        Match photos, videos and celebrations, as they happen.
       </p>
       <ul className="mt-4 grid gap-3 sm:grid-cols-2">
         {SOCIAL_HIGHLIGHTS.map((item) => (

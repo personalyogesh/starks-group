@@ -17,6 +17,10 @@ export const PUBLIC_SITE = {
   location: "Morrisville, NC",
   contactEmail: "starksgroup@starksgrp.org",
   contactPhone: "+1 909-999-0153",
+  timeZone: "America/New_York",
+  /** Name used in "Starks vs ..." and how approved results may refer to the club. */
+  teamName: "Starks",
+  resultNames: ["Starks", "Starks Cricket", "Starks Cricket Club"],
   /**
    * External scoring / scheduling platform when live results are not listed on this site.
    */
@@ -29,11 +33,57 @@ export const PUBLIC_SITE = {
   },
   myCricket360: {
     title: "My Cricket 360",
+    /** Club slug in the My Cricket 360 public API. */
+    slug: "starks",
+    /** Same-origin route; see next.config.js. */
+    apiBase: "/mc360",
     status: "coming-soon" as const,
     blurb:
       "Player registration, team tools and consent-managed public content will move to My Cricket 360. This website will display only approved public updates from club admins.",
   },
 } as const;
+
+/**
+ * Shown on the homepage, oldest first. Shirt colours are matched by eye from the season photos.
+ * 2018 and 2019 photos show no club shirt, so those years are drawn as an outline.
+ */
+export const SEASONS = [
+  { year: "2018", kit: { body: "transparent", sleeves: "transparent" }, photo: "2018-2338216B-E3B7-4DC0-84F4-140DD26E712A_1_105_c.jpeg" },
+  { year: "2019", kit: { body: "transparent", sleeves: "transparent" }, photo: "2019-E3512868-4C70-4DA1-BD4E-D88778232B1A_1_105_c.jpeg" },
+  { year: "2021", kit: { body: "#24408f", sleeves: "#1d4fd0" }, photo: "2021-90C915BD-95FF-4144-9B18-6FA4609C6D06_1_105_c.jpeg" },
+  { year: "2022", kit: { body: "#1b4a5c", sleeves: "#16323f" }, photo: "2022-DFA579B4-1D93-4542-8364-B58E16F2BE7F_1_105_c.jpeg" },
+  { year: "2023", kit: { body: "#f0bf3a", sleeves: "#17181c" }, photo: "2023-4AC7F60B-14DB-4050-8641-789C8422DBB7_1_105_c.jpeg" },
+  { year: "2024", kit: { body: "#1f3d5c", sleeves: "#14202e" }, photo: "2024-809617D5-5BFE-460E-8726-47251787C5B3.jpeg" },
+  { year: "2025", kit: { body: "#1c2238", sleeves: "#1c2238" }, photo: "2025-FB6530B0-B344-41B8-8A5A-5950DB4AB80A_1_105_c.jpeg" },
+  { year: "2026", kit: { body: "#17527a", sleeves: "#14233a" }, photo: "2026-F17E7EF7-A41A-4FD8-B660-1014D3A8CD73_1_105_c.jpeg" },
+] as const;
+
+export const ENQUIRY_TOPICS = [
+  {
+    id: "play",
+    label: "Playing for the club",
+    subject: "I would like to play for Starks Cricket",
+    hint: "Tell us your experience, what you play (batting, bowling, keeping) and when you’re free.",
+  },
+  {
+    id: "sponsor",
+    label: "Sponsorship",
+    subject: "Sponsorship inquiry — Starks Cricket",
+    hint: "Tell us about your business and how you’d like to support the club.",
+  },
+  {
+    id: "volunteer",
+    label: "Volunteering",
+    subject: "Volunteering with Starks Cricket",
+    hint: "Tell us what you’d like to help with and when you’re free.",
+  },
+  {
+    id: "other",
+    label: "Something else",
+    subject: "Question for Starks Cricket",
+    hint: "Ask us anything about the club.",
+  },
+] as const;
 
 export type ClubAnnouncement = {
   id: string;

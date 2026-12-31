@@ -1,0 +1,16 @@
+/* Each club sets these variables; every club-kit component reads its colours from them. */
+@keyframes club-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+.club-fade {
+  animation: club-fade 0.35s ease-out;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .club-fade {
+    animation: none;
+  }
+}

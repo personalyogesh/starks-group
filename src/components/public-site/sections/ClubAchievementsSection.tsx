@@ -8,9 +8,6 @@ export function ClubAchievementsSection({ id = "club-highlights" }: { id?: strin
       <h2 id={id} className="text-2xl font-extrabold text-brand-deep dark:text-slate-50">
         Club highlights
       </h2>
-      <p className="mt-2 text-sm text-slate-600 dark:text-slate-400 max-w-2xl">
-        Participation and milestones we can verify from club records—not audience estimates or unofficial awards.
-      </p>
       <ul className="mt-4 grid gap-3 sm:grid-cols-3">
         {VERIFIED_CLUB_HIGHLIGHTS.map((item) => (
           <li
